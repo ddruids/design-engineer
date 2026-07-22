@@ -1,0 +1,14 @@
+{
+  "name": "design-engineer",
+  "owner": {
+    "name": "ddruids",
+    "url": "https://github.com/ddruids"
+  },
+  "plugins": [
+    {
+      "name": "design-engineer",
+      "source": "./",
+      "description": "Unified design engineering agent — Figma-to-frontend conversion plus a senior-level engineering handbook for React/Next.js/TypeScript work."
+    }
+  ]
+}

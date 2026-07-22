@@ -1,0 +1,9 @@
+{
+  "name": "design-engineer",
+  "description": "Unified design engineering agent — converts Figma designs into production-ready frontend systems and enforces an opinionated engineering handbook (React, Next.js App Router, TypeScript, Tailwind, ShadCN, Framer Motion, a11y, performance, AI/trading/crypto UI patterns).",
+  "version": "1.0.0",
+  "author": {
+    "name": "ddruids",
+    "url": "https://github.com/ddruids"
+  }
+}
